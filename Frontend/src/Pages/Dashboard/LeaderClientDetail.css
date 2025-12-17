@@ -1,0 +1,66 @@
+.leader-detail-container {
+  padding: 40px;
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+  min-height: 100vh;
+}
+
+.client-info {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 24px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.responses-section {
+  display: grid;
+  gap: 16px;
+}
+
+.response-card {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.rating {
+  color: #4f46e5;
+  font-weight: 600;
+}
+
+.comment {
+  background: #f3f4f6;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 8px;
+}
+
+.leader-input {
+  width: 100%;
+  margin-top: 10px;
+  min-height: 70px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+.complete-btn {
+  margin-top: 10px;
+  padding: 8px 14px;
+  background: #16a34a;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+.completed-badge {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 12px;
+  background: #dcfce7;
+  color: #166534;
+  border-radius: 999px;
+  font-size: 13px;
+}

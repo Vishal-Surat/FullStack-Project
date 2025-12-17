@@ -1,0 +1,77 @@
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.register-card {
+  width: 420px;
+  background: white;
+  padding: 36px 32px;
+  border-radius: 16px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+}
+
+.register-card h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #1f2937;
+  font-size: 26px;
+}
+
+.register-error {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 14px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.register-card input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 15px;
+}
+
+.register-card input:focus {
+  outline: none;
+  border-color: #43cea2;
+  box-shadow: 0 0 0 3px rgba(67, 206, 162, 0.25);
+}
+
+.register-card button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border-radius: 10px;
+  border: none;
+  background: #43cea2;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.register-card button:hover {
+  background: #38b2ac;
+}
+
+.register-card p {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.register-card a {
+  color: #185a9d;
+  font-weight: 500;
+  text-decoration: none;
+}
